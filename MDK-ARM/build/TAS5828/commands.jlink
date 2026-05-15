@@ -1,0 +1,6 @@
+r
+halt
+loadfile "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\MDK-ARM\build\TAS5828\TAS5828.hex"
+r
+go
+exit

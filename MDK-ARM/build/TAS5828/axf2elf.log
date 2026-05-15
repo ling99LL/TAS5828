@@ -1,0 +1,4 @@
+arm-none-eabi-objcopy --update-section ER_IROM1="C:\Users\Administrator\AppData\Local\Temp\\TAS5828_SKDHENzB.bin" "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\MDK-ARM\build\TAS5828/TAS5828.axf" "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\MDK-ARM\build\TAS5828/TAS5828.elf"
+
+arm-none-eabi-objcopy: c:\Users\Administrator\Documents\Cubemxproject\TAS5828\MDK-ARM\build\TAS5828/TAS5828.elf: warning: allocated section `RW_IRAM1' not in segment
+

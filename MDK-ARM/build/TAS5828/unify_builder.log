@@ -1,0 +1,562 @@
+[2025-12-21 21:24:47]	[info] incremental build: 28 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\font.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\gpio.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\i2c.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\oled.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\stm32f4xx_hal_msp.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\stm32f4xx_it.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\system_stm32f4xx.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tim.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_cortex.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma_ex.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_exti.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash_ex.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash_ramfunc.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_gpio.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_i2c.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_i2c_ex.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr_ex.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_rcc.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_rcc_ex.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_tim.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_tim_ex.c': object (.o) file not exist
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\MDK-ARM\startup_stm32f401xc.s': object (.o) file not exist
+
+[2025-12-21 21:25:05]	[done]
+	build successfully !
+
+[2025-12-21 21:25:27]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2025-12-21 21:25:27]	[done]
+	build successfully !
+
+[2025-12-23 21:38:25]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2025-12-23 21:38:27]	[done]
+	build successfully !
+
+[2025-12-23 21:38:38]	[done]
+	build successfully !
+
+[2025-12-23 22:20:10]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2025-12-23 22:20:10]	[done]
+	build successfully !
+
+[2026-01-10 15:00:28]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 15:00:30]	[done]
+	build successfully !
+
+[2026-01-10 15:22:27]	[done]
+	build successfully !
+
+[2026-01-10 15:59:56]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 15:59:56]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 51: Error:  #79: expected a type specifier
+  HAL_Delay(10000);
+            ^
+".\..\Core\Src\main.c", line 51: Error:  #260-D: explicit type is missing ("int" assumed)
+  HAL_Delay(10000);
+  ^
+".\..\Core\Src\main.c", line 51: Error:  #147: declaration is incompatible with "void HAL_Delay(uint32_t)"  (declared at line 233 of "../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h")
+  HAL_Delay(10000);
+  ^
+.\..\Core\Src\main.c: 0 warnings, 3 errors
+
+[2026-01-10 16:00:23]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 16:00:23]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 30: Warning:  #14-D: extra text after expected end of preprocessing directive
+  #include "tas5828.h"nclude "string.h"
+                      ^
+".\..\Core\Src\main.c", line 63: Error:  #8: missing closing quote
+      sprintf(message2, "VOL: %lu// I2C 句柄�? i2c.h 中声明，这里做外部引用以防止未声明错�?
+                        ^
+".\..\Core\Src\main.c", line 64: Error:  #18: expected a ")"
+  extern I2C_HandleTypeDef hi2c1;
+  ^
+".\..\Core\Src\main.c", line 87: Error:  #79: expected a type specifier
+    HAL_Delay(20); // 单片机启动比OLED上电�?,需要延迟等待一�?
+              ^
+".\..\Core\Src\main.c", line 87: Error:  #260-D: explicit type is missing ("int" assumed)
+    HAL_Delay(20); // 单片机启动比OLED上电�?,需要延迟等待一�?
+    ^
+".\..\Core\Src\main.c", line 87: Error:  #147: declaration is incompatible with "void HAL_Delay(uint32_t)"  (declared at line 233 of "../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h")
+    HAL_Delay(20); // 单片机启动比OLED上电�?,需要延迟等待一�?
+    ^
+".\..\Core\Src\main.c", line 88: Error:  #169: expected a declaration
+    if(OLED_Init() != 0) {
+    ^
+".\..\Core\Src\main.c", line 97: Warning:  #12-D: parsing restarts here after previous syntax error
+    HAL_Delay(50); // 单片机启动比OLED上电�?,需要延迟等待一�?
+                 ^
+".\..\Core\Src\main.c", line 99: Error:  #77-D: this declaration has no storage class or type specifier
+    HAer_St
+    ^
+".\..\Core\Src\main.c", line 100: Error:  #65: expected a ";"
+    int count = 0;
+    ^
+".\..\Core\Src\main.c", line 101: Error:  #79: expected a type specifier
+    char message[20] = "" ;art(&htim2, TIM_CHANNEL_ALL);
+                               ^
+".\..\Core\Src\main.c", line 101: Error:  #79: expected a type specifier
+    char message[20] = "" ;art(&htim2, TIM_CHANNEL_ALL);
+                                       ^
+".\..\Core\Src\main.c", line 101: Error:  #260-D: explicit type is missing ("int" assumed)
+    char message[20] = "" ;art(&htim2, TIM_CHANNEL_ALL);
+                           ^
+".\..\Core\Src\main.c", line 103: Error:  #40: expected an identifier
+    __HAL_TIM_SET_COUNTER(&htim2, 0);
+    ^
+".\..\Core\Src\main.c", line 103: Error:  #18: expected a ")"
+    __HAL_TIM_SET_COUNTER(&htim2, 0);
+    ^
+".\..\Core\Src\main.c", line 103: Error:  #65: expected a ";"
+    __HAL_TIM_SET_COUNTER(&htim2, 0);
+    ^
+".\..\Core\Src\main.c", line 107: Error:  #260-D: explicit type is missing ("int" assumed)
+    set_tas5828_volume_minus_10db();
+    ^
+".\..\Core\Src\main.c", line 111: Error:  #148: variable "message"  has already been initialized
+    char message[20] = "" ;
+         ^
+".\..\Core\Src\main.c", line 115: Error:  #169: expected a declaration
+    while (1)
+    ^
+".\..\Core\Src\main.c", line 137: Warning:  #12-D: parsing restarts here after previous syntax error
+       OLED_PrintString(barX, 0, message, &font16x16, OLED_COLOR_NORMAL);
+                                                                        ^
+".\..\Core\Src\main.c", line 139: Error:  #40: expected an identifier
+       OLED_DrawFilledRectangle(barX, barY, (uint8_t)barWidth, barHeight, OLED_COLOR_NORMAL);
+                                            ^
+".\..\Core\Src\main.c", line 139: Error:  #260-D: explicit type is missing ("int" assumed)
+       OLED_DrawFilledRectangle(barX, barY, (uint8_t)barWidth, barHeight, OLED_COLOR_NORMAL);
+       ^
+".\..\Core\Src\main.c", line 139: Error:  #92: identifier-list parameters may only be used in a function definition
+       OLED_DrawFilledRectangle(barX, barY, (uint8_t)barWidth, barHeight, OLED_COLOR_NORMAL);
+       ^
+".\..\Core\Src\main.c", line 139: Error:  #147: declaration is incompatible with "void OLED_DrawFilledRectangle(uint8_t, uint8_t, uint8_t, uint8_t, OLED_ColorMode)"  (declared at line 23 of "../Core/Inc/oled.h")
+       OLED_DrawFilledRectangle(barX, barY, (uint8_t)barWidth, barHeight, OLED_COLOR_NORMAL);
+       ^
+".\..\Core\Src\main.c", line 141: Error:  #260-D: explicit type is missing ("int" assumed)
+        OLED_ShowFrame();
+        ^
+".\..\Core\Src\main.c", line 141: Error:  #147: declaration is incompatible with "void OLED_ShowFrame()"  (declared at line 18 of "../Core/Inc/oled.h")
+        OLED_ShowFrame();
+        ^
+".\..\Core\Src\main.c", line 142: Error:  #79: expected a type specifier
+        HAL_Delay(100); // 根据需要调整更新频率ntf (message, "COUNT: %lu", (unsigned long)count);
+                  ^
+".\..\Core\Src\main.c", line 142: Error:  #260-D: explicit type is missing ("int" assumed)
+        HAL_Delay(100); // 根据需要调整更新频率ntf (message, "COUNT: %lu", (unsigned long)count);
+        ^
+".\..\Core\Src\main.c", line 145: Error:  #79: expected a type specifier
+       OLED_PrintASCIIString(0, 0, message, &afont16x8, OLED_COLOR_NORMAL);
+                             ^
+".\..\Core\Src\main.c", line 145: Error:  #79: expected a type specifier
+       OLED_PrintASCIIString(0, 0, message, &afont16x8, OLED_COLOR_NORMAL);
+                                ^
+".\..\Core\Src\main.c", line 145: Error:  #757: variable "message"  is not a type name
+       OLED_PrintASCIIString(0, 0, message, &afont16x8, OLED_COLOR_NORMAL);
+                                   ^
+".\..\Core\Src\main.c", line 145: Error:  #79: expected a type specifier
+       OLED_PrintASCIIString(0, 0, message, &afont16x8, OLED_COLOR_NORMAL);
+                                            ^
+".\..\Core\Src\main.c", line 145: Error:  #757: constant "OLED_COLOR_NORMAL"  is not a type name
+       OLED_PrintASCIIString(0, 0, message, &afont16x8, OLED_COLOR_NORMAL);
+                                                        ^
+.\..\Core\Src\main.c: 3 warnings, 30 errors
+
+[2026-01-10 16:00:33]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 16:00:33]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 51: Error:  #79: expected a type specifier
+  HAL_Delay(10000);
+            ^
+".\..\Core\Src\main.c", line 51: Error:  #260-D: explicit type is missing ("int" assumed)
+  HAL_Delay(10000);
+  ^
+".\..\Core\Src\main.c", line 51: Error:  #147: declaration is incompatible with "void HAL_Delay(uint32_t)"  (declared at line 233 of "../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h")
+  HAL_Delay(10000);
+  ^
+.\..\Core\Src\main.c: 0 warnings, 3 errors
+
+[2026-01-10 16:01:00]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 16:01:01]	[done]
+	build successfully !
+
+[2026-01-10 16:01:40]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 16:01:40]	[done]
+	build successfully !
+
+[2026-01-10 16:02:24]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 16:02:25]	[done]
+	build successfully !
+
+[2026-01-10 16:03:50]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-10 16:03:50]	[done]
+	build successfully !
+
+[2026-01-10 17:35:48]	[done]
+	build successfully !
+
+[2026-01-10 17:36:39]	[done]
+	build successfully !
+
+[2026-01-11 17:17:57]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 17:17:58]	[done]
+	build successfully !
+
+[2026-01-11 17:18:29]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 17:18:29]	[done]
+	build successfully !
+
+[2026-01-11 17:28:02]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 17:28:02]	[done]
+	build successfully !
+
+[2026-01-11 17:34:53]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 17:34:53]	[done]
+	build successfully !
+
+[2026-01-11 17:55:24]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 17:55:24]	[done]
+	build successfully !
+
+[2026-01-11 17:56:35]	[done]
+	build successfully !
+
+[2026-01-11 19:29:46]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:29:46]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\tas5828.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\tas5828.d .\..\Core\Src\tas5828.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\tas5828.c", line 107: Error:  #147-D: declaration is incompatible with "void set_tas5828_volume(void)"  (declared at line 26 of "../Core/Inc/tas5828.h")
+  void set_tas5828_volume(uint32_t count) {
+       ^
+".\..\Core\Src\tas5828.c", line 127: Error:  #20: identifier "TAS5828_REG_DAC_GAIN" is undefined
+      data_buffer[0] = TAS5828_REG_DAC_GAIN; // 寄存器地址 0x4C 
+                       ^
+".\..\Core\Src\tas5828.c", line 130: Error:  #20: identifier "TAS5828_ADDR" is undefined
+      res = HAL_I2C_Master_Transmit(&hi2c1, TAS5828_ADDR, data_buffer, 2, 100);
+                                            ^
+.\..\Core\Src\tas5828.c: 0 warnings, 3 errors
+
+[2026-01-11 19:31:18]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:31:18]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\tas5828.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\tas5828.d .\..\Core\Src\tas5828.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\tas5828.c", line 42: Error:  #40: expected an identifier
+      const uint8_t TAS5828_ADDR = 0x60 << 1; // 7-bit
+                    ^
+".\..\Core\Src\tas5828.c", line 110: Error:  #147-D: declaration is incompatible with "void set_tas5828_volume(void)"  (declared at line 26 of "../Core/Inc/tas5828.h")
+  void set_tas5828_volume(uint32_t count) {
+       ^
+.\..\Core\Src\tas5828.c: 0 warnings, 2 errors
+
+[2026-01-11 19:38:49]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:38:49]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 141: Error:  #140: too many arguments in function call
+          set_tas5828_volume((uint32_t)count); // 调用修改后的函数
+                             ^
+.\..\Core\Src\main.c: 0 warnings, 1 error
+
+[2026-01-11 19:38:57]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:38:57]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 141: Error:  #140: too many arguments in function call
+          set_tas5828_volume((uint32_t)count); // 调用修改后的函数
+                             ^
+.\..\Core\Src\main.c: 0 warnings, 1 error
+
+[2026-01-11 19:41:52]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:41:52]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\tas5828.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\tas5828.d .\..\Core\Src\tas5828.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\tas5828.c", line 42: Error:  #40: expected an identifier
+      const uint8_t TAS5828_ADDR = 0x60 << 1; // 7-bit
+                    ^
+.\..\Core\Src\tas5828.c: 0 warnings, 1 error
+
+[2026-01-11 19:42:24]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:42:24]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\tas5828.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\tas5828.d .\..\Core\Src\tas5828.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\tas5828.c", line 42: Error:  #40: expected an identifier
+      uint8_t TAS5828_ADDR = 0x60 << 1; // 7-bit
+              ^
+.\..\Core\Src\tas5828.c: 0 warnings, 1 error
+
+[2026-01-11 19:42:42]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:42:42]	[done]
+	build successfully !
+
+[2026-01-11 19:43:27]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 19:43:27]	[done]
+	build successfully !
+
+[2026-01-11 19:58:10]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:58:10]	compilation failed at : "c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c", exit code: 1
+command: 
+  "C:\Keil_v5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I.cmsis/include -IRTE/_TAS5828 -I../Core/Src -D"USE_HAL_DRIVER" -D"STM32F401xC" --cpu Cortex-M4.fp --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\TAS5828\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\TAS5828\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 208: Error:  #65: expected a ";"
+  {
+  ^
+".\..\Core\Src\main.c", line 237: Warning:  #12-D: parsing restarts here after previous syntax error
+                                |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
+                                                                        ^
+".\..\Core\Src\main.c", line 238: Warning:  #111-D: statement is unreachable
+    RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
+    ^
+".\..\Core\Src\main.c", line 238: Error:  #20: identifier "RCC_ClkInitStruct" is undefined
+    RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
+    ^
+.\..\Core\Src\main.c: 2 warnings, 2 errors
+
+[2026-01-11 19:58:59]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 19:58:59]	[done]
+	build successfully !
+
+[2026-01-11 20:00:41]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:00:42]	[done]
+	build successfully !
+
+[2026-01-11 20:04:59]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 20:05:00]	[done]
+	build successfully !
+
+[2026-01-11 20:06:13]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:06:13]	[done]
+	build successfully !
+
+[2026-01-11 20:10:44]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\tas5828.c': source file has been changed.
+
+[2026-01-11 20:10:45]	[done]
+	build successfully !
+
+[2026-01-11 20:25:18]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:25:18]	[done]
+	build successfully !
+
+[2026-01-11 20:26:53]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:26:53]	[done]
+	build successfully !
+
+[2026-01-11 20:29:01]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:29:01]	[done]
+	build successfully !
+
+[2026-01-11 20:30:16]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:30:17]	[done]
+	build successfully !
+
+[2026-01-11 20:30:45]	[done]
+	build successfully !
+
+[2026-01-11 20:32:06]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:32:06]	[done]
+	build successfully !
+
+[2026-01-11 20:34:52]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:34:52]	[done]
+	build successfully !
+
+[2026-01-11 20:35:07]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:35:07]	[done]
+	build successfully !
+
+[2026-01-11 20:36:45]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Administrator\Documents\Cubemxproject\TAS5828\Core\Src\main.c': source file has been changed.
+
+[2026-01-11 20:36:45]	[done]
+	build successfully !
+
